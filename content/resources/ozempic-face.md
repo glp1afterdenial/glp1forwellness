@@ -1,7 +1,7 @@
 ---
 title: "Ozempic Face: What Causes It and How to Prevent Facial Volume Loss on GLP-1s"
 date: 2026-10-07
-lastmod: 2026-10-07
+lastmod: 2026-10-14
 description: "Ozempic face is rapid facial volume loss from GLP-1 weight loss. What causes it, who's at risk, and how to prevent or treat it while staying on medication."
 summary: "Ozempic face is rapid facial volume loss from GLP-1 weight loss. What causes it, who's at risk, and how to prevent or treat it while staying on medication."
 keywords: ["ozempic face", "ozempic face before and after", "how to prevent ozempic face", "semaglutide facial aging", "GLP-1 face sagging", "ozempic face treatment", "ozempic face filler", "why does ozempic make your face look old", "wegovy face", "GLP-1 facial volume loss", "ozempic face prevention", "semaglutide face wrinkles"]
