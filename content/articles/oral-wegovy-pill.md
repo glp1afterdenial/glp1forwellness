@@ -1,7 +1,7 @@
 ---
 title: "Oral Wegovy Pill: The First GLP-1 Weight Loss Pill (2026 Guide)"
 date: 2026-10-07
-lastmod: 2026-10-14
+lastmod: 2026-11-05
 description: "The FDA-approved oral Wegovy pill costs $149/mo. How it compares to injectable Wegovy, compounded semaglutide, and what to know before switching."
 summary: "The FDA-approved oral Wegovy pill costs $149/mo. How it compares to injectable Wegovy, compounded semaglutide, and what to know before switching."
 keywords: ["oral Wegovy pill", "Wegovy pill vs injection", "oral semaglutide weight loss", "semaglutide pill", "Wegovy pill cost", "oral GLP-1 for weight loss", "Wegovy tablet", "oral semaglutide 25mg", "Wegovy pill availability 2026", "GLP-1 pill vs injection", "oral Wegovy side effects", "semaglutide pill weight loss results"]

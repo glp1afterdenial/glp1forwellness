@@ -1,7 +1,7 @@
 ---
 title: "Oak Loves You Review: GLP-1 Prescriptions From $159/mo (2026)"
 date: 2026-10-07
-lastmod: 2026-10-14
+lastmod: 2026-11-05
 description: "Oak Loves You review — semaglutide from $159/mo with Vitamin B12, ships in 1-2 days. Take the 5-minute quiz for a free medical review."
 summary: "Oak Loves You review — semaglutide from $159/mo with Vitamin B12, ships in 1-2 days. Take the 5-minute quiz for a free medical review."
 keywords: ["oak loves you review", "oak loves you GLP-1", "oak loves you semaglutide", "oak health GLP-1", "oak loves you cost", "oak loves you legit", "oak loves you weight loss", "oak loves you vs gala", "oak loves you coupon", "telehealth GLP-1 review", "oak compounded semaglutide", "oak loves you tirzepatide"]
